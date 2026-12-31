@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=LinuxCast
+GenericName=Wireless Display
+Comment=Wirelessly mirror your Linux desktop
+Exec=linux-cast
+Icon=org.linuxcast.LinuxCast
+Terminal=false
+Categories=AudioVideo;Video;
+StartupNotify=true

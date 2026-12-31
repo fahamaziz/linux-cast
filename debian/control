@@ -1,0 +1,21 @@
+Source: linux-cast
+Section: video
+Priority: optional
+Maintainer: Faham Aziz <fahamaziz7@gmail.com>
+Build-Depends: debhelper-compat (= 13), cargo, rustc
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+
+Package: linux-cast
+Architecture: amd64
+Depends: ${shlibs:Depends}, ${misc:Depends},
+ network-manager,
+ xdg-desktop-portal,
+ gstreamer1.0-pipewire,
+ gstreamer1.0-plugins-base,
+ gstreamer1.0-plugins-good,
+ gstreamer1.0-plugins-bad
+Recommends: wpasupplicant, gstreamer1.0-plugins-ugly
+Description: Native Rust Miracast wireless display application
+ LinuxCast is a native GTK4 and libadwaita application for
+ wireless display discovery and desktop mirroring on Linux.

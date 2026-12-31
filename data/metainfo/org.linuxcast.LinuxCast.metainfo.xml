@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.linuxcast.LinuxCast</id>
+  <name>LinuxCast</name>
+  <summary>Wireless display and screen mirroring</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer_name>Faham Aziz</developer_name>
+  <description>
+    <p>
+      LinuxCast is a native GTK4 and libadwaita application
+      for wireless display discovery and desktop mirroring
+      on Linux systems.
+    </p>
+  </description>
+  <launchable type="desktop-id">org.linuxcast.LinuxCast.desktop</launchable>
+  <provides>
+    <binary>linux-cast</binary>
+  </provides>
+</component>
